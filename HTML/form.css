@@ -1,0 +1,59 @@
+form{
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    background-color: rgb(205, 224, 224);
+}
+form h1{
+    text-align: center;
+}
+form input{
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+.name{
+   display: flex;
+   flex-direction: column;
+}
+.pass{
+     display: flex;
+   flex-direction: column;
+}
+.email{
+     display: flex;
+   flex-direction: column;
+}
+.btn{
+    text-align: center;
+}
+div button{
+    height: 40px;
+    width: 100px;
+    border-radius: 8px;
+    background-color: rgb(127, 127, 215);
+}
+button:hover{
+    background-color: green;
+}
+
+.tbl{
+    display: flex;
+    justify-content: center;
+    flex-direction: ;
+}
+
+select{
+    height: 30px;
+    width: 150px;
+    border-radius: 5px;
+}
+
+@media(max-width:400px){
+    form{
+        background-color: blue;
+    }
+}

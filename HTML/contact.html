@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+
+</head>
+<body>
+    <div>
+        <h1>REQUIREMENTS</h1>
+        <ul>
+            <li>Name is important</li>
+            <li>Email is important</li>
+            <li>Password must have special characters</li>
+        </ul>
+    </div>
+    <br><hr>
+
+
+
+
+    <form action="/index.html">
+        <h1>CONTACT US</h1>
+        <div class="name">
+            <label for="name">NAME:</label>
+            <input type="text" placeholder="Enter your name"/>
+        </div><br>
+        <div class="pass">
+            <label for="password">PASSWORD:</label>
+            <input type="password" placeholder="Enter your pass"/>
+        </div><br>
+        <div class="email">
+            <label>EMAIL:</label>
+            <input type="email" placeholder="Enter Your Email"/>
+        </div>
+        <div>
+            <h2>CHOOSE YOUR GENDER</h2>
+            <label>MALE</label>
+            <input type="radio" name="gender"/>
+            <label>FEMALE</label>
+            <input type="radio" name="gender"/>
+        </div>
+        <div class="qal">
+            <h2>SELECT QUALIFICATION</h2>
+            <label for="qualification" name="qualification">10TH</label>
+            <input type="checkbox" value="qualification"/>
+            <label for="qualification" name="qualification">12TH</label>
+            <input type="checkbox" value="qualification"/>
+            <label for="qualification" name="qualification">GRADUATION</label>
+            <input type="checkbox" value="qualification"/>
+        </div>
+
+
+        <div class="slc">
+            <h2>SELECT YOUR CITY</h2>
+            <select>
+                <option>LUCKNOW</option>
+                <option>DELHI</option>
+                <option>MUMBAI</option>
+                <option>KOLKATA</option>
+            </select>
+        </div>
+        <div>
+            <h2>ATTACH YOUR FILE</h2>
+            <input type="file"/>
+        </div>
+        <div>
+            <h2>CHOOSE YOUR TIME</h2>
+            <label></label>
+            <input type="time"/>
+            <input type="date"/>
+        </div>
+
+        <div class="btn">
+            <button type="submit">SUBMIT</button>
+        </div>
+        
+    </form><br><hr>
+
+
+    
+    <div class="tbl">
+        <h1>TIME TABLE</h1>
+    </div>
+    <div class="tbl">
+        <table border="1px">
+        <thead>
+            <tr>
+                <th>MON</th>
+                <th>TUE</th>
+                <th>WED</th>
+                <th>THU</th>
+                <th>FRI</th>
+                <th>SAT</th>
+                <th>SUN</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>HTML</td><td>CSS</td><td>BOOTSTRAP</td><td>JAVA SCRIPT</td><td>NODE JS</td><td>EXPRESS JS</td><td>MONGO DB</td></tr>
+        </tbody>
+    </table>
+    </div>
+     
+</body>
+</html>

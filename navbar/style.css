@@ -1,0 +1,104 @@
+.nav{
+    height: 80px;
+    width: 100vw;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0px 12px 0px 15px;
+    flex-wrap: wrap;
+    position: fixed;
+    margin-top: -20px;
+}
+
+
+.logo img{
+    height: 40px;
+
+}
+.about{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 500px;
+    margin-left: 20px;
+    font-weight: bolder;
+    font-size: larger;
+}
+.about a{
+    text-decoration: none;
+    color: black;
+}
+.login{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 150px;
+    gap:7px;
+}
+.search{
+    height: 40px;
+    width: 80px;
+    border: 2px solid black;
+    border-radius: 13px;
+}
+.GM{
+    height: 38px;
+    width: 100px;
+     border-radius: 13px;
+}
+.NT{
+    height: 38px;
+    width: 108px;
+    background-color:#FF916D;
+    border-radius: 13px;
+}
+.Sign{
+    height: 38px;
+    width: 86px;
+    background-color:#3489DF;
+    border-radius: 13px;
+}
+.log{
+    height: 38px;
+    width: 66px;
+    color: blue;
+    /* border-radius: 13px; */
+    background-color: white;
+    border:none ;
+
+}
+.login button{
+    font-weight: bold;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+
+
+
+}
+.card{
+    height: 400px;
+    width: 300px;
+    background-color: rgb(206, 206, 227);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.card img{
+    border-radius: 10px;
+}
+#content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
